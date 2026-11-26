@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../CSS/style.css">
+    <script href="../JS/script.js" defer></script>
+    <title>sistema legal da escolinha</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logtip">
+        <h1>Escola XXX</h1>
+      </div>
+      <nav class="menu">
+        <ul>
+          <li>sobre</li>
+          <li>contato</li>
+        </ul>
+      </nav>
+    </header>
+
+    <aside class="asc-cadastro">
+      <h2>Cadastro Aluno</h2>
+      <form method="get" class="Cadastro">
+        <label for="txtnome">Nome completo</label>
+        <input
+          type="txtnome"
+          value=""
+          type="text"
+          required
+          id="nomeComp"
+          placeholder="oioi"
+        /><br />
+
+        <label for="txtidade">Idade</label>
+        <input
+          type="txtidade"
+          value=""
+          type="number"
+          required
+          id="idade"
+          placeholder="oioi"
+        /><br />
+
+        <label for="txturma">Turma</label>
+        <select name="txtturma" id="turma" type="">
+          <option value="3m1">3m1</option>
+          <option value="3m2">3m2</option>
+          <option value="3m3">3m3</option></select
+        ><br />
+
+        <label for="txtnota">Nota 1</label>
+        <input
+          type="txtnota"
+          value=""
+          type="number"
+          required
+          id="nota1"
+          placeholder="oioi"
+        /><br />
+
+        <label for="txtnota">Nota 2</label>
+        <input
+          type="txtnota"
+          value=""
+          type="number"
+          required
+          id="nota2"
+          placeholder="oioi"
+        /><br />
+
+        <button id="cad" type="submit">Cadastrar</button>
+        <button id="limp" type="reset">Limpar</button>
+      </form>
+    </aside>
+    <main class="dashbord-content">
+      <h2>Registro Geral</h2>
+      <section class="content-alunos">
+        <div class="tt alunos">
+          <h3>total alunos</h3>
+          <p>0</p>
+        </div>
+        <div class="ap alunos">
+          <h3>alunos aprovados</h3>
+          <p>0</p>
+        </div>
+
+        <div class="rp alunos">
+          <h3>alunos reprovados</h3>
+          <p>0</p>
+        </div>
+      </section>
+
+      <section class="content-Lista">
+        <h2>Lista de Estudantes</h2>
+
+        <table border="1" class="table-alunos">
+          <tr>
+            <th colspan="2" id="deletar">Nome</th>
+            <th>Turma</th>
+            <th>Idade</th>
+            <th>Nota 1</th>
+            <th>Nota 2</th>
+            <th>media</th>
+            <th>Situaçao Final</th>
+          </tr>
+          <tr>
+            <td><span>X</span></td>
+            <td>Thiago</td>
+            <td>3m1 - log</td>
+            <td>18</td>
+            <td>5</td>
+            <td>9</td>
+            <td>7</td>
+            <td class="Ap">Aprovado</td>
+          </tr>
+
+          <tr>
+            <td><span>X</span></td>
+            <td>izabele</td>
+            <td>3m1</td>
+            <td>18</td>
+            <td>8</td>
+            <td>9</td>
+            <td>8.5</td>
+            <td class="Rp">Aprovado</td>
+          </tr>
+
+          <tr>
+            <td><span>X</span></td>
+            <td>lucaiz</td>
+            <td>3m3</td>
+            <td>18</td>
+            <td>5</td>
+            <td>8</td>
+            <td>7</td>
+            <td class="Ap ">Passou</td>
+          </tr>
+
+          <tr>
+            <td><span>X</span></td>
+            <td>rodrigo Kill</td>
+            <td>3m1</td>
+            <td>99+</td>
+            <td>0</td>
+            <td>-5</td>
+            <td>-2.5</td>
+            <td class="rodrigo">Deploravel</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026</p>
+    </footer>
+  </body>
+</html>
