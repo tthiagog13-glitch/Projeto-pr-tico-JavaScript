@@ -13,7 +13,10 @@
   <body>
     <header class="header">
       <div class="logtip">
-        <img src="https://img.magnific.com/vetores-gratis/vetor-de-design-de-gradiente-colorido-de-passaro_343694-2506.jpg?semt=ais_hybrid&w=740&q=80" alt="logo" />
+        <img
+          src="https://img.magnific.com/vetores-gratis/vetor-de-design-de-gradiente-colorido-de-passaro_343694-2506.jpg?semt=ais_hybrid&w=740&q=80"
+          alt="logo"
+        />
         <h1>Instituto Educacional Senac</h1>
       </div>
       <nav class="menu">
@@ -26,16 +29,13 @@
     </header>
 
     <aside class="asc-cadastro">
-      <form method="get" class="Cadastro">
+      <form method="get" id="cadastro" class="Cadastro">
         <h2>
           Cadastro de Aluno
           <span class="material-symbols-outlined">person_add</span>
         </h2>
-<<<<<<< HEAD
-        <label for="txtnome">Nome completo:</label><br />
-=======
+
         <label for="nomeComp">Nome completo:</label><br />
->>>>>>> 832ffd3 (Versão Final (aberto somente para alterações na estrutura visual))
         <input
           type="text"
           required
@@ -43,53 +43,22 @@
           placeholder="Ex.: Gabriel Oliveira Santos"
         /><br />
 
-<<<<<<< HEAD
-        <label for="txtidade">Idade:</label><br />
-=======
         <label for="idade">Idade:</label><br />
->>>>>>> 832ffd3 (Versão Final (aberto somente para alterações na estrutura visual))
-        <input
-          type="number"
-          required
-          id="idade"
-          placeholder="Ex.: 17"
-        /><br />
+        <input type="number" required id="idade" placeholder="Ex.: 17" /><br />
 
-        <label for="txtturma">Turma:</label><br />
-<<<<<<< HEAD
-        <select name="txtturma" id="turma" type="" required>
-=======
-        <select name="txtturma" id="turma" required>
->>>>>>> 832ffd3 (Versão Final (aberto somente para alterações na estrutura visual))
+        <label for="turma">Turma:</label><br />
+        <select name="turma" id="turma" required>
           <option value="vazio" selected disabled>Selecione a turma</option>
           <option value="3m1">3º Ano M1</option>
           <option value="3m2">3º Ano M2</option>
           <option value="3m3">3º Ano M3</option></select
         ><br />
 
-<<<<<<< HEAD
-        <label for="txtnota">Primeira avaliação:</label><br />
-=======
         <label for="nota1">Primeira avaliação:</label><br />
->>>>>>> 832ffd3 (Versão Final (aberto somente para alterações na estrutura visual))
-        <input
-          type="number"
-          required
-          id="nota1"
-          placeholder="Ex.: 8,0"
-        /><br />
+        <input type="number" required id="nota1" placeholder="Ex.: 8,0" /><br />
 
-<<<<<<< HEAD
-        <label for="txtnota">Segunda avaliação:</label><br />
-=======
         <label for="nota2">Segunda avaliação:</label><br />
->>>>>>> 832ffd3 (Versão Final (aberto somente para alterações na estrutura visual))
-        <input
-          type="number"
-          required
-          id="nota2"
-          placeholder="Ex.: 9,0"
-        /><br />
+        <input type="number" required id="nota2" placeholder="Ex.: 9,0" /><br />
 
         <div class="botoes">
           <button id="cad" type="submit">Cadastrar aluno</button>
@@ -133,15 +102,16 @@
             <span>Média</span>
             <span>Situação acadêmica</span>
           </li>
-        </ul> 
-
-        <ul id="lista-alunos" class="lista-alunos">
         </ul>
+
+        <ul id="lista-alunos" class="lista-alunos"></ul>
       </section>
     </main>
 
     <footer class="footer">
-      <p>&copy; 2026 Instituto Educacional Senac. Todos os direitos reservados.</p>
+      <p>
+        &copy; 2026 Instituto Educacional Senac. Todos os direitos reservados.
+      </p>
     </footer>
     <script src="../JS/script.js" defer></script>
   </body>
