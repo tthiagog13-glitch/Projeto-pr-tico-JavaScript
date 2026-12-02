@@ -30,8 +30,6 @@ body {
   background: #fbfaf6;
 }
 
-
-
 .header {
   grid-area: header;
 
@@ -72,7 +70,6 @@ body {
   font-size: 1rem;
   font-weight: bold;
 }
-
 
 .asc-cadastro {
   grid-area: cad;
@@ -138,7 +135,6 @@ body {
   background: #ffffff;
 }
 
-
 .botoes {
   display: flex;
   justify-content: center;
@@ -173,7 +169,6 @@ body {
 #limp {
   background: #873f45;
 }
-
 
 .dashbord-content {
   grid-area: main;
@@ -238,8 +233,6 @@ body {
   background: #f1dddd;
   color: #873f45;
 }
-
-
 
 .content-Lista {
   display: flex;
@@ -327,11 +320,6 @@ body {
   border-right: 6px solid #873f45;
 }
 
-.deploravel {
-  border-right: 6px solid #873f45;
-  box-shadow: 0 0 10px rgba(135, 63, 69, 0.2);
-}
-
 .Ap {
   color: #4f7543;
 }
@@ -339,12 +327,6 @@ body {
 .Rp {
   color: #873f45;
 }
-
-.rodrigo {
-  color: #873f45;
-}
-
-
 
 .footer {
   grid-area: footer;
