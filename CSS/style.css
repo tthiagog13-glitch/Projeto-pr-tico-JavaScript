@@ -292,10 +292,7 @@ body {
 .lista-alunos .material-symbols-outlined {
   color: #873f45;
   font-weight: bold;
-<<<<<<< HEAD
-=======
   cursor: pointer;
->>>>>>> 832ffd3 (Versão Final (aberto somente para alterações na estrutura visual))
 }
 
 .cabecalho {
@@ -344,12 +341,9 @@ body {
   background: #263b36;
   color: #e8e9e2;
 }
-<<<<<<< HEAD
-=======
 
 .semAluno {
   text-align: center;
   font-size: 2rem;
   font-weight: bold;
 }
->>>>>>> 832ffd3 (Versão Final (aberto somente para alterações na estrutura visual))
