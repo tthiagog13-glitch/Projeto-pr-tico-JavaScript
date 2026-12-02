@@ -19,8 +19,9 @@
       </div>
       <nav class="menu">
         <ul>
-          <li>Sobre a instituição</li>
+          <li>Ajuda</li>
           <li>Contato</li>
+          <li>Ouvidoria</li>
         </ul>
       </nav>
     </header>
@@ -52,7 +53,8 @@
         /><br />
 
         <label for="txtturma">Turma:</label><br />
-        <select name="txtturma" id="turma" type="">
+        <select name="txtturma" id="turma" type="" required>
+          <option value="vazio" selected disabled>Selecione a turma</option>
           <option value="3m1">3º Ano M1</option>
           <option value="3m2">3º Ano M2</option>
           <option value="3m3">3º Ano M3</option></select
@@ -109,9 +111,7 @@
 
       <section class="content-Lista">
         <h2>Relação de Alunos</h2>
-
-        <ul class="lista-alunos">
-                    
+        <ul>
           <li class="cabecalho">
             <span></span>
             <span>Nome completo</span>
@@ -122,6 +122,10 @@
             <span>Média</span>
             <span>Situação acadêmica</span>
           </li>
+        </ul>
+
+        <ul class="lista-alunos">
+                    
 
           <li class="aluno aprovado">
             <span class="material-symbols-outlined">close</span>
@@ -134,83 +138,7 @@
             <b class="Ap">Aprovado</b>
           </li>
 
-          <li class="aluno aprovado">
-            <span class="material-symbols-outlined">close</span>
-            <span>Isabela Ferreira Costa</span>
-            <span>3º Ano M1</span>
-            <span>18</span>
-            <span>8</span>
-            <span>9</span>
-            <span>8.5</span>
-            <b class="Ap">Aprovado</b>
-          </li>
-
-          <li class="aluno reprovado">
-            <span class="material-symbols-outlined">close</span>
-            <span>Lucas Almeida Santos</span>
-            <span>3º Ano M3</span>
-            <span>18</span>
-            <span>5</span>
-            <span>5</span>
-            <span>5</span>
-            <b class="Rp">Reprovado</b>
-          </li>
-
-          <li class="aluno reprovado">
-            <span class="material-symbols-outlined">close</span>
-            <span>Matheus Rodrigues Lima</span>
-            <span>3º Ano M3</span>
-            <span>18</span>
-            <span>5</span>
-            <span>5</span>
-            <span>5</span>
-            <b class="Rp">Reprovado</b>
-          </li>
-          
-          <li class="aluno reprovado">
-            <span class="material-symbols-outlined">close</span>
-            <span>Pedro Henrique Souza</span>
-            <span>3º Ano M3</span>
-            <span>18</span>
-            <span>5</span>
-            <span>5</span>
-            <span>5</span>
-            <b class="Rp">Reprovado</b>
-          </li>
-          
-          <li class="aluno reprovado">
-            <span class="material-symbols-outlined">close</span>
-            <span>João Gabriel Mendes</span>
-            <span>3º Ano M2</span>
-            <span>18</span>
-            <span>5</span>
-            <span>5</span>
-            <span>5</span>
-            <b class="Rp">Reprovado</b>
-          </li>
-          
-          <li class="aluno reprovado">
-            <span class="material-symbols-outlined">close</span>
-            <span>Rafael Carvalho Silva</span>
-            <span>3º Ano M1</span>
-            <span>18</span>
-            <span>5</span>
-            <span>5</span>
-            <span>5</span>
-            <b class="Rp">Reprovado</b>
-          </li>
-          
-          <li class="aluno reprovado">
-            <span class="material-symbols-outlined">close</span>
-            <span>Mariana Oliveira Lima</span>
-            <span>3º Ano M3</span>
-            <span>18</span>
-            <span>5</span>
-            <span>5</span>
-            <span>5</span>
-            <b class="Rp">Reprovado</b>
-          </li>
-          
+         
           
       </section>
     </main>
