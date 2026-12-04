@@ -87,7 +87,7 @@ function addInfo(info, clas, i) {
   if (info === "close") {
     infoStudant.classList.add(clas);
 
-    infoStudant.addEventListener("click", () => {
+    infoStudant.addEventListener("dblclick", () => {
       studantListFic.splice(i, 1);
       showStudant();
     });

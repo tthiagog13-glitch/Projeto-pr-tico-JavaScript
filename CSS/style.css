@@ -282,7 +282,7 @@ body {
   background: #e8e9e2;
   border-radius: 8px;
 
-  transition: background 0.2s;
+  transition: 0.2s;
 }
 
 .lista-alunos .aluno:hover {
@@ -290,9 +290,10 @@ body {
 }
 
 .lista-alunos .material-symbols-outlined {
-  color: #d90718;
+  color: #d91727;
   font-weight: bold;
   cursor: pointer;
+  user-select: none;
 }
 
 .cabecalho {
