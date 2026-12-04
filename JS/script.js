@@ -168,9 +168,43 @@ formCad.addEventListener("submit", (event) => {
     }
   }
   let ageStudant = inputAge.value;
+  if (ageStudant > 18) {
+    alert("A idade não pode ser maior que 18!!!");
+    formCad.reset();
+    return;
+  } else if (ageStudant < 5) {
+    alert("O aluno tem q ter pelo menos 5 aninhos!!!");
+    formCad.reset();
+    return;
+  }
+
   let classStudant = inputClass.value;
+  if (classStudant === "vazio") {
+    alert("insira uma turma papa proseguir!");
+    formCad.reset();
+  }
+
   let gradeStudant = Number(inputGrade.value);
+  if (gradeStudant > 10) {
+    alert("Insira uma nota menor ou igual a 10!!! (PRIMEIRA NOTA)");
+    formCad.reset();
+    return;
+  } else if (gradeStudant < -1) {
+    alert("Insira uma nota maior ou igual a 0!!! (PRIMEIRA NOTA)");
+    formCad.reset();
+    return;
+  }
+
   let gradeStudant2 = Number(inputGrade2.value);
+  if (gradeStudant2 > 10) {
+    alert("Insira uma nota menor ou igual a 10!!! (SEGUNDA NOTA)");
+    formCad.reset();
+    return;
+  } else if (gradeStudant2 < -1) {
+    alert("Insira uma nota maior ou igual a 0!!! (SEGUNDA NOTA)");
+    formCad.reset();
+    return;
+  }
 
   let averageNew = (gradeStudant + gradeStudant2) / 2;
   let situation;
