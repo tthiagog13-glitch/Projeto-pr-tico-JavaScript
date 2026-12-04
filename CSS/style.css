@@ -290,7 +290,7 @@ body {
 }
 
 .lista-alunos .material-symbols-outlined {
-  color: #873f45;
+  color: #d90718;
   font-weight: bold;
   cursor: pointer;
 }
@@ -322,11 +322,13 @@ body {
 }
 
 .Ap {
-  color: #4f7543;
+  color: #399d1a;
+  font-weight: bold;
 }
 
 .Rp {
-  color: #873f45;
+  color: #ff0015;
+  font-weight: bold;
 }
 
 .footer {
