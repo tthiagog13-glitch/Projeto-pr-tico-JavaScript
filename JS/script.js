@@ -160,6 +160,13 @@ formCad.addEventListener("submit", (event) => {
   event.preventDefault();
 
   let nameComplete = inputName.value.trim();
+  for (studant of studantListFic) {
+    if (studant.nameComplet === nameComplete) {
+      formCad.reset();
+      alert("Já existe um aluno com esse nome!");
+      return;
+    }
+  }
   let ageStudant = inputAge.value;
   let classStudant = inputClass.value;
   let gradeStudant = Number(inputGrade.value);
